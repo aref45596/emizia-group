@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emizia Software</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شاشة إدخال الاسم -->
+  <div id="name-screen">
+    <div class="name-box">
+      <img src="icon.png" class="logo" alt="Emizia Logo">
+      <h2>ادخل اسمك للمتابعة</h2>
+      <input type="text" id="username" placeholder="اكتب اسمك هنا...">
+      <button id="enter-btn">دخول</button>
+    </div>
+  </div>
+
+  <!-- شاشة الترحيب -->
+  <div id="welcome-screen">
+    <p class="welcome-text" id="welcome-text"></p>
+  </div>
+
+  <!-- شريط الأزرار الجانبي -->
+  <aside class="sidebar">
+    <div class="circle-btn" data-section="home" title="الرئيسية">🏠</div>
+    <div class="circle-btn" data-section="apps" title="تحميل التطبيقات">⬇️</div>
+    <div class="circle-btn" data-section="platforms" title="المنصات">📰</div>
+    <div class="circle-btn" data-section="contact" title="تواصل معنا">❗</div>
+    <div class="theme-toggle" title="تبديل الثيم">🌗</div>
+  </aside>
+
+  <!-- المحتوى -->
+  <main>
+    <header class="company-name">Emizia Software Group</header>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="active">
+      <p class="note red">قد تجد بعض الصفحات قيد الإنشاء ، لا تقلق</p>
+
+      <p class="intro">
+        أهلا بك في الموقع الرسمي لمجموعة إيميزيا للبرمجيات، نحن نقدم أفضل الخدمات لتلبية احتياجات مستخدمي الأجهزة الإلكترونية،
+        <span class="red">وللأسف أن برامجنا لا تعمل على نظام تشغيل أندرويد، فقط ويندوز</span> لكن المنصات تعمل على أي نظام تشغيل.
+      </p>
+
+      <p class="intro">
+        تم إطلاق مجموعة إيميزيا لإكساب واكتساب المهارات والخبرات البرمجية، وقد تأسست على يد السيد عارف قطيفاني.
+      </p>
+
+      <p class="intro">
+        إذا واجهت أي مشكلة أو عطل فني أو أي خطأ، فيرجى منك المراسلة على الإنستجرام وسيتم حل مشكلتك بسرعة.
+      </p>
+
+      <p class="red final-text">هيا يا <span id="user-name"></span>، اذهب إلى تصفح موقعنا ومنصاتنا وبرامجنا!</p>
+    </section>
+
+    <!-- تحميل التطبيقات -->
+    <section id="apps">
+      <h2>تحميل التطبيقات</h2>
+      <div class="programs">
+        <!-- برنامج 1 -->
+        <div class="card">
+          <h3>Chat Emizia</h3>
+          <p>برنامج محادثة بين الذكاء الاصطناعي والبشر بشكل خفيف</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/1gdpe8gy4oziuks/chat+emizia.zip/file','_blank')">تحميل</button>
+        </div>
+        <!-- برنامج 2 -->
+        <div class="card">
+          <h3>Trans Nova</h3>
+          <p>مترجم متعدد اللغات</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/jrrk6gkjx6t6epq/trans_nova.exe/file','_blank')">تحميل</button>
+        </div>
+        <!-- برنامج 3 -->
+        <div class="card">
+          <h3>Clip Box</h3>
+          <p>اضف جميع ملاحظاتك وتذكيراتك اليومية بسهولة وأمان</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/pq7i7x61stu1qhn/ClipBox.exe/file','_blank')">تحميل</button>
+        </div>
+        <!-- برنامج 4 -->
+        <div class="card">
+          <h3>Photo Flex</h3>
+          <p>يمكنك الآن تحويل صيغة أي صورة تريدها الى صيغة اخرى بسهولة فائقة</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/htmo9a7awjyph6j/PhotoFlex.exe/file','_blank')">تحميل</button>
+        </div>
+        <!-- برنامج 5 -->
+        <div class="card">
+          <h3>Brain Quest</h3>
+          <p>درب عقلك مع العاب تختبر ذكائك ومجموعة اسئلة عامة للذكاء</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/1yli8xtaqhypve4/brain+quest.zip/file','_blank')">تحميل</button>
+        </div>
+        <!-- برنامج 6 -->
+        <div class="card">
+          <h3>Math Craft</h3>
+          <p>آلة حاسبة علمية سريعة مع محرر أكواد برمجية لبايثون , سهل وبسيط</p>
+          <button class="download-btn" onclick="window.open('https://www.mediafire.com/file/fcnb9z6gejvxd22/math+craft.exe/file','_blank')">تحميل</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- المنصات -->
+    <section id="platforms">
+      <h2>المنصات</h2>
+      <button class="platform-btn">Word Way</button>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact">
+      <h2>تواصل معنا</h2>
+      <div class="socials">
+        <a href="http://www.youtube.com/@emizia-aref" target="_blank"><img src="youtube.svg" class="social-icon" alt="YouTube"></a>
+        <a href="https://www.instagram.com/emizia_pro?igsh=MW45NjFqZndxOGYxag==" target="_blank"><img src="instagram.svg" class="social-icon" alt="Instagram"></a>
+        <a href="#" target="_blank"><img src="tiktok.svg" class="social-icon" alt="TikTok"></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:"Baloo Bhaijaan 2",sans-serif; }
+
+:root {
+  --bg:#f9f9ff; --text:#222; --accent:#00c6ff; --bubble:rgba(0,0,0,0.05);
+}
+
+body.dark { --bg:#0e1525; --text:#e4e8ff; --accent:#00c6ff; --bubble:rgba(255,255,255,0.05); }
+
+body { background:var(--bg); color:var(--text); transition:0.6s; overflow-x:hidden; }
+
+/* شاشة الاسم */
+#name-screen { position:fixed; inset:0; background:linear-gradient(135deg,#00c6ff,#0072ff); display:flex; justify-content:center; align-items:center; z-index:1000; }
+.name-box { background:#fff; color:#000; padding:30px 50px; border-radius:25px; text-align:center; box-shadow:0 0 25px rgba(0,0,0,0.4); animation:float 3s ease-in-out infinite; }
+.name-box .logo { width:80px; margin-bottom:10px; }
+.name-box input { width:100%; padding:10px; margin:15px 0; border-radius:10px; border:2px solid #0072ff; outline:none; text-align:center; font-size:1.1rem; }
+.name-box button { background:linear-gradient(45deg,#00c6ff,#0072ff); border:none; color:#fff; padding:10px 25px; border-radius:20px; font-size:1rem; cursor:pointer; transition:0.4s; }
+.name-box button:hover { transform:scale(1.1); }
+@keyframes float {0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+/* شاشة الترحيب */
+#welcome-screen { position:fixed; inset:0; background:var(--bg); display:none; justify-content:center; align-items:center; z-index:999; text-align:center; }
+.welcome-text { font-size:1.6rem; color:var(--accent); opacity:0; transition:opacity 1s; }
+
+/* الشريط الجانبي */
+.sidebar { position:fixed; right:20px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:15px; z-index:50; }
+.circle-btn, .theme-toggle { width:55px; height:55px; border-radius:50%; background:var(--bubble); display:flex; justify-content:center; align-items:center; font-size:1.6rem; cursor:pointer; transition:0.4s; box-shadow:0 0 10px transparent; }
+.circle-btn:hover, .theme-toggle:hover { transform:scale(1.15); box-shadow:0 0 20px var(--accent); color:var(--accent); }
+
+/* المحتوى */
+main { padding:80px 120px; }
+header.company-name { text-align:center; font-size:2rem; color:var(--accent); text-shadow:0 0 15px var(--accent); animation:glow 3s infinite alternate; }
+@keyframes glow { from{ text-shadow:0 0 10px var(--accent);} to{ text-shadow:0 0 25px var(--accent);} }
+
+section { display:none; opacity:0; transition:opacity 0.8s; }
+section.active { display:block; opacity:1; }
+
+.red { color:red; }
+.intro { margin:25px 0; line-height:2; font-size:1.1rem; }
+.final-text { margin-top:40px; font-size:1.3rem; }
+
+/* برامج التطبيقات */
+.programs { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:25px; }
+.card { background:rgba(0,0,0,0.1); padding:20px; border-radius:15px; text-align:center; box-shadow:0 0 15px rgba(0,0,0,0.3); transition:0.3s; }
+.card:hover { transform:scale(1.05); box-shadow:0 0 25px var(--accent); }
+.download-btn { background:linear-gradient(45deg,#ff416c,#ff4b2b); border:none; color:#fff; padding:10px 20px; border-radius:10px; cursor:pointer; transition:0.3s; }
+.download-btn:hover { transform:scale(1.1); box-shadow:0 0 25px #ff416c; }
+
+/* المنصات */
+.platform-btn { padding:15px 30px; font-size:1.1rem; border-radius:20px; border:none; background:linear-gradient(45deg,#00c6ff,#0072ff); color:#fff; cursor:pointer; transition:0.3s; }
+.platform-btn:hover { transform:scale(1.1); box-shadow:0 0 25px var(--accent); }
+
+/* تواصل معنا */
+.socials { display:flex; gap:25px; margin-top:20px; justify-content:center; }
+.social-icon { width:60px; transition:0.3s; }
+.social-icon:hover { transform:scale(1.2); filter:drop-shadow(0 0 15px var(--accent)); }
